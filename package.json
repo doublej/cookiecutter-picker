@@ -1,0 +1,21 @@
+{
+  "name": "cookiecutter-picker",
+  "version": "1.0.0",
+  "description": "Interactive CLI for selecting cookiecutter templates",
+  "type": "module",
+  "bin": {
+    "cookiecutter-picker": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "bun run src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.1.0"
+  }
+}
